@@ -1,0 +1,9 @@
+default_profile.json
+profiles/*.json
+!profiles/.gitkeep
+__pycache__/
+.venv/
+venv/
+README_Robocopy_GUI.md
+.idea/
+.vscode/

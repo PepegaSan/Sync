@@ -1,0 +1,29 @@
+{
+  "editor_source": "D:\\Source",
+  "editor_target": "E:\\Backup",
+  "interval_minutes": "60",
+  "options": {
+    "/MIR": false,
+    "/E": true,
+    "/XO": true,
+    "/COPY:DAT": true,
+    "/Z": true,
+    "/W:2": true,
+    "/R:3": true,
+    "/NP": true,
+    "/L": false
+  },
+  "jobs": [
+    {
+      "source": "D:\\Source",
+      "target": "E:\\Backup"
+    }
+  ],
+  "log_to_file": false,
+  "log_file_path": "",
+  "window_geometry": "",
+  "selected_profile": "Default",
+  "startup_profile": "",
+  "start_minimized_to_tray": false,
+  "minimize_on_close_to_tray": true
+}
