@@ -30,4 +30,4 @@ Copy `default_profile.example.json` to `default_profile.json` and add your own p
 
 ## License
 
-MIT
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
